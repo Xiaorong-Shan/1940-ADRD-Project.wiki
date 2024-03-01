@@ -11,7 +11,7 @@ U.S. Department of Transportation Federal Highway Administration: https://www.fh
 # Wells
 
 # EPA Monitor Measurement
-https://aqs.epa.gov/aqsweb/airdata/download_files.html
+All species and measurement: https://aqs.epa.gov/aqsweb/airdata/download_files.html
 
 OC and EC parameters: https://www3.epa.gov/ttnamti1/files/ambient/pm25/spec/urg3000-method-codes.pdf
 
