@@ -5,10 +5,14 @@ U.S. Department of Transportation Federal Highway Administration: https://www.fh
 
 # Power Plant
 
-2010
+## 2010
+disperseR Lucas
+/projects/HAQ_LAB/lhennem/disperseR/main/output/exp/coal_hyads_grids
+pm2.5 exposure version: /projects/HAQ_LAB/lhennem/disperseR/main/output/exp25/grids_model.lm.cv_single_poly
 
 
 # Wells
+
 
 # EPA Monitor Measurement
 All species and measurement: https://aqs.epa.gov/aqsweb/airdata/download_files.html
