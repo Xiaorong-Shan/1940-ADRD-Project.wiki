@@ -6,6 +6,8 @@ https://acp.copernicus.org/articles/20/14547/2020/acp-20-14547-2020-discussion.h
 # Power Plant
 
 ## 2010
+
+AMPD: https://campd.epa.gov/data which include facility lon, lat, so2 emission, max capacity
 disperseR Lucas
 /projects/HAQ_LAB/lhennem/disperseR/main/output/exp/coal_hyads_grids
 pm2.5 exposure version: /projects/HAQ_LAB/lhennem/disperseR/main/output/exp25/grids_model.lm.cv_single_poly
