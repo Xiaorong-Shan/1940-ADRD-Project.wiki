@@ -7,7 +7,9 @@ https://acp.copernicus.org/articles/20/14547/2020/acp-20-14547-2020-discussion.h
 
 ## 2010
 
-AMPD: https://campd.epa.gov/data which include facility lon, lat, so2 emission, max capacity
+EPA CAMPD: https://campd.epa.gov/data which include facility lon, lat, so2 emission, max capacity
+
+EPA eGRID: https://www.epa.gov/egrid/historical-egrid-data
 
 EIA generators: https://www.eia.gov/electricity/data/eia860m/
 
