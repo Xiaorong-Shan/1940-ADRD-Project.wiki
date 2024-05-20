@@ -35,3 +35,6 @@ OC and EC parameters: https://www3.epa.gov/ttnamti1/files/ambient/pm25/spec/urg3
 # Satellite 
 
 PM2.5: https://sites.wustl.edu/acag/datasets/surface-pm2-5/#V5.GL.04
+
+#Others
+National emissions trend in all sources: https://www.epa.gov/air-emissions-inventories/air-pollutant-emissions-trends-data
