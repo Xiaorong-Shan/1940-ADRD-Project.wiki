@@ -19,6 +19,12 @@ EIA generators: https://www.eia.gov/electricity/data/eia860m/
 
 Instruction guide: https://www.seia.org/sites/default/files/EIA-860.pdf
 
+AMPD & eGRID crosswalk:
+
+https://www.epa.gov/power-sector/power-sector-data-crosswalk
+
+https://github.com/USEPA/camd-eia-crosswalk#contributing-to-the-crosswalk
+
 disperseR Lucas
 /projects/HAQ_LAB/lhennem/disperseR/main/output/exp/coal_hyads_grids
 pm2.5 exposure version: /projects/HAQ_LAB/lhennem/disperseR/main/output/exp25/grids_model.lm.cv_single_poly
