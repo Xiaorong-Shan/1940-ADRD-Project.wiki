@@ -19,7 +19,7 @@ EIA generators: https://www.eia.gov/electricity/data/eia860m/
 
 Instruction guide: https://www.seia.org/sites/default/files/EIA-860.pdf
 
-AMPD & eGRID crosswalk:
+AMPD (EPA) & EIA crosswalk:
 
 https://www.epa.gov/power-sector/power-sector-data-crosswalk
 
