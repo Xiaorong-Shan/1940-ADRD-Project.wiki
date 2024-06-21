@@ -29,6 +29,7 @@ disperseR Lucas
 /projects/HAQ_LAB/lhennem/disperseR/main/output/exp/coal_hyads_grids
 pm2.5 exposure version: /projects/HAQ_LAB/lhennem/disperseR/main/output/exp25/grids_model.lm.cv_single_poly
 
+hyads 2010: https://osf.io/8gdau/
 
 # Wells
 
